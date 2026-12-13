@@ -4,3 +4,8 @@ let score="7"
 let valueInNumber=Number(score)
 console.log(typeof valueInNumber);
 console.log(valueInNumber)
+
+let value=7
+let negvalue=-value
+console.log(value)
+console.log(negvalue);
